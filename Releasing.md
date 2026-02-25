@@ -3,4 +3,4 @@
 - Create a new full-version tag (e.g. `v1.2.3`)
 - Generate release notes (and modify as needed)
 - Publish release
-- Update any sem-ver tag to point at the same commit as the new full-version tag (e.g. update `v1` to point at the new `v1.2.3`)
+- Update any sem-ver tag to point at the new full-version tag (e.g. update `v1` to point at the new `v1.2.3`)
