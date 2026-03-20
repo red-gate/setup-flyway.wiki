@@ -1,6 +1,3 @@
-- Go to [Releases](https://github.com/red-gate/setup-flyway/releases)
-- Draft a new release
-- Create a new full-version tag (e.g. `v1.2.3`)
-- Generate release notes (and modify as needed)
-- Publish release
-- Update any sem-ver tag to point at the new full-version tag (e.g. update `v1` to point at the new `v1.2.3`)
+- Go to the [release workflow](https://github.com/red-gate/setup-flyway/actions/workflows/release.yml)
+- Run the automated release workflow with a full version input (e.g. `v1.2.3`)
+- Modify release notes for the new release as needed
